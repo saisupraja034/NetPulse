@@ -20,9 +20,30 @@ ignored `.env` file. `DATABASE_URL` can optionally provide the complete
 `mysql+pymysql` connection URL. Create or select the target database, then apply
 the schema with `alembic upgrade head` before starting the API.
 
+For a local database configuration, start from the example file:
+
+```bash
+cp .env.example .env
+```
+
 Open `http://127.0.0.1:8000/docs` for the six endpoints. FastAPI builds
 `/openapi.json` from the route declarations, request/response models, examples,
 and documented error responses.
+
+## Run the frontend
+
+After starting the API, use a second terminal:
+
+```bash
+cd frontend
+cp .env.example .env
+npm install
+npm run dev
+```
+
+Open `http://localhost:5173`. The dashboard uses the API URL in
+`frontend/.env` and provides device registration, status updates, inventory
+counts, and offline alerts.
 
 The API provides `POST /devices` (201), `GET /devices`,
 `GET /devices/{device_id}`, `PATCH /devices/{device_id}/status`, `GET /alerts`,
