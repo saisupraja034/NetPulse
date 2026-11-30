@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.2.0] - 2026-11-30
+
+### Added
+
+- Organized the SQL-backed NetPulse API and dashboard under `netpluse_sql/`.
+- Added a standalone FastAPI + React Items CRUD walkthrough under `fastapi_react/`.
+- Added a NetPulse MongoDB repository variant with an in-memory default under `netplusse_mongodb/`.
+- Added root setup instructions and Vite-origin CORS support to the SQL API.
+
 ## [0.2.0] - 2026-11-27
 
 ### Added
